@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.FormularioController" spacing="9" prefWidth="420">
+    <Label text="Datos de la orden"/>
+    <Label text="Código"/><TextField fx:id="txtCodigo" editable="false"/>
+    <Label text="Tipo"/><ComboBox fx:id="cmbTipo" promptText="Seleccione tipo"/>
+    <Label text="Descripción"/><TextField fx:id="txtDescripcion"/>
+    <Label text="Cantidad de copias"/><TextField fx:id="txtCopias" promptText="1 a 100"/>
+    <Label text="Cliente existente"/><ComboBox fx:id="cmbCliente" promptText="Seleccione cliente"/>
+    <Label text="O nuevo cliente: nombre"/><TextField fx:id="txtNombre"/>
+    <Label text="Correo del cliente"/><TextField fx:id="txtCorreo"/>
+    <Label text="Páginas (Documento)"/><TextField fx:id="txtPaginas"/>
+    <Label text="Modalidad"/><ComboBox fx:id="cmbModalidad"/>
+    <Label text="Tamaño (Afiche)"/><ComboBox fx:id="cmbTamano"/>
+    <Label text="Acabado"/><ComboBox fx:id="cmbAcabado"/>
+    <HBox spacing="10"><Button text="Guardar" onAction="#guardar"/><Button text="Cancelar" onAction="#cancelar"/></HBox>
+</VBox>

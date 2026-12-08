@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.PrincipalController"
+            prefWidth="900"
+            prefHeight="560">
+
+    <top>
+        <VBox spacing="10">
+            <Label text="EcoPrint"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+            <TextField fx:id="txtBuscar"
+                       promptText="Buscar por código o cliente..."/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tabla">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="110"/>
+                <TableColumn fx:id="colCliente" text="Cliente" prefWidth="190"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colValor" text="Valor" prefWidth="120"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+            <HBox spacing="10">
+                <Button text="Nueva orden" onAction="#nuevo"/>
+                <Button text="Editar" onAction="#editar"/>
+                <Button text="Eliminar" onAction="#eliminar"/>
+                <Button text="Avanzar estado" onAction="#avanzar"/>
+            </HBox>
+            <HBox spacing="30">
+                <Label fx:id="lblTotal" text="Órdenes: 0"/>
+                <Label fx:id="lblSuma" text="Total: $0"/>
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>
